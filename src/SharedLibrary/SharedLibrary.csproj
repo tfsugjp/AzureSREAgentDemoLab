@@ -9,7 +9,7 @@
 
   <ItemGroup>
     <PackageReference Include="Microsoft.Azure.Cosmos" Version="3.65.0" />
-    <PackageReference Include="Microsoft.Identity.Abstractions" Version="9.0.0" />
+    <PackageReference Include="Microsoft.Identity.Abstractions" Version="12.9.0" />
     <PackageReference Include="Microsoft.Identity.Web" Version="4.19.0" />
     <PackageReference Include="OpenTelemetry.Api" Version="1.15.3" />
     <PackageReference Include="OpenTelemetry.Extensions.Hosting" Version="1.15.3" />
